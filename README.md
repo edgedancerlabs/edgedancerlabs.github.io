@@ -19,6 +19,8 @@ The documents are published as web pages at **https://edgedancerlabs.github.io/*
 
 Each document contains an English and a German version.
 
+The imprint for all apps: [imprint](https://edgedancerlabs.github.io/imprint) (`imprint.md`).
+
 ## Structure
 
 ```

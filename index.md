@@ -12,3 +12,5 @@ Privacy policies and support documents for apps published by edgedancerlabs.
 | [Deuterium](apps/deuterium/) | [Privacy Policy](apps/deuterium/privacy-policy) · [Delete your account](apps/deuterium/account-deletion) |
 
 Each document is available in English and German.
+
+[Imprint / Impressum](imprint)

@@ -4,7 +4,7 @@ title: Nexus Fusion – Privacy Policy
 
 # Nexus Fusion – Privacy Policy
 
-*Last updated: 18 November 2026* · [Deutsche Fassung](#deutsch)
+*Last updated: 22 November 2026* · [Deutsche Fassung](#deutsch)
 
 Nexus Fusion is an offline puzzle game by edgedancerlabs. It does not collect, send or share any personal data.
 
@@ -19,14 +19,14 @@ Nexus Fusion is an offline puzzle game by edgedancerlabs. It does not collect, s
 
 If this policy changes, the new version will be published on this page with a new date. If the game ever sends data off your device (for example for a shared leaderboard), it will ask you first, and this policy will say what is sent and why before that happens.
 
-**Contact:** edgedancerlabs — please use the contact address shown on the game's Google Play page.
+**Responsible and contact:** Thomas Petzke (edgedancerlabs), Graßdorfer Straße 69c, 04425 Taucha, Germany, [edgedancerlabs@gmail.com](mailto:edgedancerlabs@gmail.com). See also the [imprint](../../imprint).
 
 ---
 
 # Datenschutzerklärung
 {: #deutsch}
 
-*Stand: 18. November 2026*
+*Stand: 22. November 2026*
 
 Nexus Fusion ist ein Offline-Puzzlespiel von edgedancerlabs. Es erhebt, sendet oder teilt keine personenbezogenen Daten.
 
@@ -41,4 +41,4 @@ Nexus Fusion ist ein Offline-Puzzlespiel von edgedancerlabs. Es erhebt, sendet o
 
 Ändert sich diese Erklärung, erscheint die neue Fassung mit neuem Datum auf dieser Seite. Sollte das Spiel jemals Daten von deinem Gerät senden (etwa für eine gemeinsame Bestenliste), fragt es dich vorher, und diese Erklärung nennt vorher, was gesendet wird und warum.
 
-**Kontakt:** edgedancerlabs – bitte die Kontaktadresse auf der Google-Play-Seite des Spiels verwenden.
+**Verantwortlich und Kontakt:** Thomas Petzke (edgedancerlabs), Graßdorfer Straße 69c, 04425 Taucha, Deutschland, [edgedancerlabs@gmail.com](mailto:edgedancerlabs@gmail.com). Siehe auch das [Impressum](../../imprint#deutsch).
