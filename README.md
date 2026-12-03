@@ -15,6 +15,7 @@ The documents are published as web pages at **https://edgedancerlabs.github.io/*
 | App          | Privacy Policy | Account / Data Deletion |
 |--------------|----------------|-------------------------|
 | Nexus Fusion | [Link](https://edgedancerlabs.github.io/apps/nexus-fusion/privacy-policy) | [Data deletion](https://edgedancerlabs.github.io/apps/nexus-fusion/data-deletion) (no accounts) |
+| Nexus Fusion Arena | [Link](https://edgedancerlabs.github.io/apps/nexus-fusion-arena/privacy-policy) | [Data deletion](https://edgedancerlabs.github.io/apps/nexus-fusion-arena/data-deletion) (no accounts; online leaderboard entry) |
 | Deuterium    | [Link](https://edgedancerlabs.github.io/apps/deuterium/privacy-policy) | [Account deletion](https://edgedancerlabs.github.io/apps/deuterium/account-deletion) |
 
 Each document contains an English and a German version.
