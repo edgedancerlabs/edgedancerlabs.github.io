@@ -20,7 +20,7 @@ Thomas Petzke (edgedancerlabs), Graßdorfer Straße 69c, 04425 Taucha, Germany, 
 
 ## 3. The online leaderboard
 
-The online leaderboard shows where you stand among everyone who plays the game and decided to join the leaderboard, in each of the six Arena modes. The first time you open it, the game asks whether you want to join. Only if you choose **Join** does the following happen.
+The online leaderboard shows where you stand among everyone who plays the game and decided to join the leaderboard, in each of the nine Arena modes. The first time you open it, the game asks whether you want to join. Only if you choose **Join** does the following happen.
 
 **What is sent and shown:**
 - your **player name**,
@@ -108,7 +108,7 @@ Thomas Petzke (edgedancerlabs), Graßdorfer Straße 69c, 04425 Taucha, Deutschla
 
 ## 3. Die Online-Bestenliste
 
-Die Online-Bestenliste zeigt, wo du unter allen stehst, die das Spiel spielen und sich entschieden haben, bei der Bestenliste mitzumachen, in jedem der sechs Arena-Modi. Wenn du sie zum ersten Mal öffnest, fragt das Spiel, ob du mitmachen möchtest. Nur wenn du **Mitmachen** wählst, geschieht Folgendes.
+Die Online-Bestenliste zeigt, wo du unter allen stehst, die das Spiel spielen und sich entschieden haben, bei der Bestenliste mitzumachen, in jedem der neun Arena-Modi. Wenn du sie zum ersten Mal öffnest, fragt das Spiel, ob du mitmachen möchtest. Nur wenn du **Mitmachen** wählst, geschieht Folgendes.
 
 **Was gesendet und angezeigt wird:**
 - dein **Spielername**,
